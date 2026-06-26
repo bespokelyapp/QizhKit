@@ -25,7 +25,7 @@ public struct FetchProgress:
 {
 	public typealias Percents = Double
 	
-	fileprivate(set) public var state: State
+	public var state: State
 	
 	public init(_ state: State = .undetermined) { self.state = state.normalized }
 	
